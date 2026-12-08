@@ -1,0 +1,57 @@
+{
+  "captured_at": "2026-12-08 14:30:42",
+  "indices": {
+    "000001": {
+      "code": "000001",
+      "name": "上证指数",
+      "temp": 43,
+      "pe_ttm": 49.25,
+      "pb": 1.97,
+      "pe_pct_5y": 71.6,
+      "pb_pct_5y": 14.1,
+      "pe_pct_3y": 52.5,
+      "pb_pct_3y": 22.5,
+      "pe_pct_10y": 81.9,
+      "pb_pct_10y": 12.8,
+      "data_date": "2026-12-07",
+      "source": "etf.whatsid.me",
+      "source_url": "https://etf.whatsid.me/indices/000001",
+      "method": "5年PE分位与5年PB分位的均值；自建温度，非有知有行口径"
+    },
+    "000688": {
+      "code": "000688",
+      "name": "科创50",
+      "temp": 87,
+      "pe_ttm": 100.53,
+      "pb": 6.44,
+      "pe_pct_5y": 89.6,
+      "pb_pct_5y": 83.8,
+      "pe_pct_3y": 82.6,
+      "pb_pct_3y": 85.1,
+      "pe_pct_10y": 89.6,
+      "pb_pct_10y": 66.9,
+      "data_date": "2026-12-07",
+      "source": "etf.whatsid.me",
+      "source_url": "https://etf.whatsid.me/indices/000688",
+      "method": "5年PE分位与5年PB分位的均值；自建温度，非有知有行口径"
+    },
+    "000510": {
+      "code": "000510",
+      "name": "中证A500",
+      "temp": 7,
+      "pe_ttm": 23.95,
+      "pb": 2.18,
+      "pe_pct_5y": 2.4,
+      "pb_pct_5y": 11.8,
+      "pe_pct_3y": 2.4,
+      "pb_pct_3y": 11.8,
+      "pe_pct_10y": 2.4,
+      "pb_pct_10y": 11.8,
+      "data_date": "2026-12-07",
+      "source": "etf.whatsid.me",
+      "source_url": "https://etf.whatsid.me/indices/000510",
+      "method": "5年PE分位与5年PB分位的均值；自建温度，非有知有行口径"
+    }
+  },
+  "errors": {}
+}

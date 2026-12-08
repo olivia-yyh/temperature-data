@@ -1,0 +1,183 @@
+{
+  "meta": {
+    "generated_at": "2026-12-08 14:30:57",
+    "as_of": "2026-12-07 20:00",
+    "extra_as_of": "2026-12-07",
+    "sources": [
+      "有知有行 · 知行温度计 https://youzhiyouxing.cn/data",
+      "投资工作台 · 指数估值 https://etf.whatsid.me/indices/valuation"
+    ],
+    "note": "额外三只指数（上证指数/科创50/中证A500）为自建温度：5年PE分位与PB分位均值，非有知有行口径。"
+  },
+  "market": {
+    "t": 31,
+    "zone": "中估",
+    "trend": "温度不变",
+    "time": "2026-12-07 20:00",
+    "probs": {
+      "低估": {
+        "prob": "40%",
+        "win5y": ">95%"
+      },
+      "中估": {
+        "prob": "38%",
+        "win5y": ">90%"
+      },
+      "高估": {
+        "prob": "22%",
+        "win5y": ">35%"
+      }
+    }
+  },
+  "bond": {
+    "t": 99,
+    "yield": "1.55%",
+    "date": "2026年12月7日"
+  },
+  "indices": {
+    "H11136.CSI": {
+      "name": "中国互联网",
+      "t": 0,
+      "iir": "--",
+      "dy": "0.94%",
+      "source": "youzhiyouxing",
+      "url": "https://youzhiyouxing.cn/data/indices/H11136.CSI"
+    },
+    "000991.SH": {
+      "name": "全指医药",
+      "t": 4,
+      "iir": "1.86%",
+      "dy": "1.23%",
+      "source": "youzhiyouxing",
+      "url": "https://youzhiyouxing.cn/data/indices/000991.SH"
+    },
+    "000932.SH": {
+      "name": "800消费",
+      "t": 5,
+      "iir": "1.06%",
+      "dy": "2.25%",
+      "source": "youzhiyouxing",
+      "url": "https://youzhiyouxing.cn/data/indices/000932.SH"
+    },
+    "000852.SH": {
+      "name": "中证1000",
+      "t": 8,
+      "iir": "3.00%",
+      "dy": "1.07%",
+      "source": "youzhiyouxing",
+      "url": "https://youzhiyouxing.cn/data/indices/000852.SH"
+    },
+    "932000.CSI": {
+      "name": "中证2000",
+      "t": 8,
+      "iir": "--",
+      "dy": "--",
+      "source": "youzhiyouxing",
+      "url": "https://youzhiyouxing.cn/data/indices/932000.CSI"
+    },
+    "399812.SZ": {
+      "name": "中证养老",
+      "t": 9,
+      "iir": "5.26%",
+      "dy": "1.74%",
+      "source": "youzhiyouxing",
+      "url": "https://youzhiyouxing.cn/data/indices/399812.SZ"
+    },
+    "000300.SH": {
+      "name": "沪深300",
+      "t": 11,
+      "iir": "5.19%",
+      "dy": "2.36%",
+      "source": "youzhiyouxing",
+      "url": "https://youzhiyouxing.cn/data/indices/000300.SH"
+    },
+    "399006.SZ": {
+      "name": "创业板指",
+      "t": 13,
+      "iir": "10.87%",
+      "dy": "0.81%",
+      "source": "youzhiyouxing",
+      "url": "https://youzhiyouxing.cn/data/indices/399006.SZ"
+    },
+    "000922.CSI": {
+      "name": "中证红利",
+      "t": 22,
+      "iir": "4.47%",
+      "dy": "4.86%",
+      "source": "youzhiyouxing",
+      "url": "https://youzhiyouxing.cn/data/indices/000922.CSI"
+    },
+    "000905.SH": {
+      "name": "中证500",
+      "t": 44,
+      "iir": "4.92%",
+      "dy": "1.52%",
+      "source": "youzhiyouxing",
+      "url": "https://youzhiyouxing.cn/data/indices/000905.SH"
+    },
+    "000016.SH": {
+      "name": "上证50",
+      "t": 52,
+      "iir": "5.02%",
+      "dy": "2.94%",
+      "source": "youzhiyouxing",
+      "url": "https://youzhiyouxing.cn/data/indices/000016.SH"
+    },
+    "000993.SH": {
+      "name": "全指信息",
+      "t": 61,
+      "iir": "7.37%",
+      "dy": "0.66%",
+      "source": "youzhiyouxing",
+      "url": "https://youzhiyouxing.cn/data/indices/000993.SH"
+    },
+    "000001": {
+      "name": "上证指数",
+      "t": 43,
+      "iir": "—",
+      "dy": "—",
+      "source": "whatsid",
+      "source_detail": {
+        "pe_ttm": 49.25,
+        "pb": 1.97,
+        "pe_pct_5y": 71.6,
+        "pb_pct_5y": 14.1,
+        "data_date": "2026-12-07"
+      },
+      "url": "https://etf.whatsid.me/indices/000001",
+      "method": "5年PE分位与5年PB分位的均值；自建温度，非有知有行口径"
+    },
+    "000688": {
+      "name": "科创50",
+      "t": 87,
+      "iir": "—",
+      "dy": "—",
+      "source": "whatsid",
+      "source_detail": {
+        "pe_ttm": 100.53,
+        "pb": 6.44,
+        "pe_pct_5y": 89.6,
+        "pb_pct_5y": 83.8,
+        "data_date": "2026-12-07"
+      },
+      "url": "https://etf.whatsid.me/indices/000688",
+      "method": "5年PE分位与5年PB分位的均值；自建温度，非有知有行口径"
+    },
+    "000510": {
+      "name": "中证A500",
+      "t": 7,
+      "iir": "—",
+      "dy": "—",
+      "source": "whatsid",
+      "source_detail": {
+        "pe_ttm": 23.95,
+        "pb": 2.18,
+        "pe_pct_5y": 2.4,
+        "pb_pct_5y": 11.8,
+        "data_date": "2026-12-07"
+      },
+      "url": "https://etf.whatsid.me/indices/000510",
+      "method": "5年PE分位与5年PB分位的均值；自建温度，非有知有行口径"
+    }
+  }
+}
