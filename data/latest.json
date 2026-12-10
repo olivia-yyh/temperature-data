@@ -1,10 +1,10 @@
 {
   "source": "https://youzhiyouxing.cn/data",
-  "captured_at": "2026-12-09 21:38:01",
-  "data_time": "2026-12-09 20:00",
-  "market_temp": 32,
+  "captured_at": "2026-12-10 21:50:04",
+  "data_time": "2026-12-10 20:00",
+  "market_temp": 33,
   "market_zone": "中估",
-  "market_trend": "温度下降",
+  "market_trend": "温度上升",
   "zones": {
     "低估": {
       "prob": "40%",
@@ -37,42 +37,42 @@
     {
       "code": "000932.SH",
       "name": "800消费",
-      "temp": 5,
+      "temp": 6,
       "earnings_yield": "1.06%",
       "dividend_yield": "2.25%"
     },
     {
       "code": "000852.SH",
       "name": "中证1000",
-      "temp": 9,
+      "temp": 10,
       "earnings_yield": "3.00%",
       "dividend_yield": "1.07%"
     },
     {
       "code": "932000.CSI",
       "name": "中证2000",
-      "temp": 10,
+      "temp": 11,
       "earnings_yield": "--",
       "dividend_yield": "--"
     },
     {
-      "code": "399812.SZ",
-      "name": "中证养老",
-      "temp": 10,
-      "earnings_yield": "5.26%",
-      "dividend_yield": "1.74%"
-    },
-    {
       "code": "000300.SH",
       "name": "沪深300",
-      "temp": 11,
+      "temp": 12,
       "earnings_yield": "5.19%",
       "dividend_yield": "2.36%"
     },
     {
+      "code": "399812.SZ",
+      "name": "中证养老",
+      "temp": 12,
+      "earnings_yield": "5.26%",
+      "dividend_yield": "1.74%"
+    },
+    {
       "code": "399006.SZ",
       "name": "创业板指",
-      "temp": 13,
+      "temp": 15,
       "earnings_yield": "10.87%",
       "dividend_yield": "0.81%"
     },
@@ -86,7 +86,7 @@
     {
       "code": "000905.SH",
       "name": "中证500",
-      "temp": 46,
+      "temp": 48,
       "earnings_yield": "4.92%",
       "dividend_yield": "1.52%"
     },
@@ -100,13 +100,13 @@
     {
       "code": "000993.SH",
       "name": "全指信息",
-      "temp": 65,
+      "temp": 66,
       "earnings_yield": "7.37%",
       "dividend_yield": "0.66%"
     }
   ],
   "bond_temp": 99,
-  "bond_yield": "1.54%",
-  "bond_date": "2026年12月9日",
+  "bond_yield": "1.52%",
+  "bond_date": "2026年12月10日",
   "changed": 1
 }
