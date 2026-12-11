@@ -1,10 +1,10 @@
 {
   "source": "https://youzhiyouxing.cn/data",
-  "captured_at": "2026-12-10 21:50:04",
-  "data_time": "2026-12-10 20:00",
+  "captured_at": "2026-12-11 21:39:23",
+  "data_time": "2026-12-11 20:00",
   "market_temp": 33,
   "market_zone": "中估",
-  "market_trend": "温度上升",
+  "market_trend": "温度不变",
   "zones": {
     "低估": {
       "prob": "40%",
@@ -44,9 +44,16 @@
     {
       "code": "000852.SH",
       "name": "中证1000",
-      "temp": 10,
+      "temp": 9,
       "earnings_yield": "3.00%",
       "dividend_yield": "1.07%"
+    },
+    {
+      "code": "000300.SH",
+      "name": "沪深300",
+      "temp": 11,
+      "earnings_yield": "5.19%",
+      "dividend_yield": "2.36%"
     },
     {
       "code": "932000.CSI",
@@ -56,25 +63,18 @@
       "dividend_yield": "--"
     },
     {
-      "code": "000300.SH",
-      "name": "沪深300",
-      "temp": 12,
-      "earnings_yield": "5.19%",
-      "dividend_yield": "2.36%"
+      "code": "399006.SZ",
+      "name": "创业板指",
+      "temp": 14,
+      "earnings_yield": "10.87%",
+      "dividend_yield": "0.81%"
     },
     {
       "code": "399812.SZ",
       "name": "中证养老",
-      "temp": 12,
+      "temp": 14,
       "earnings_yield": "5.26%",
       "dividend_yield": "1.74%"
-    },
-    {
-      "code": "399006.SZ",
-      "name": "创业板指",
-      "temp": 15,
-      "earnings_yield": "10.87%",
-      "dividend_yield": "0.81%"
     },
     {
       "code": "000922.CSI",
@@ -86,27 +86,27 @@
     {
       "code": "000905.SH",
       "name": "中证500",
-      "temp": 48,
+      "temp": 46,
       "earnings_yield": "4.92%",
       "dividend_yield": "1.52%"
     },
     {
       "code": "000016.SH",
       "name": "上证50",
-      "temp": 52,
+      "temp": 50,
       "earnings_yield": "5.02%",
       "dividend_yield": "2.94%"
     },
     {
       "code": "000993.SH",
       "name": "全指信息",
-      "temp": 66,
+      "temp": 61,
       "earnings_yield": "7.37%",
       "dividend_yield": "0.66%"
     }
   ],
   "bond_temp": 99,
   "bond_yield": "1.52%",
-  "bond_date": "2026年12月10日",
+  "bond_date": "2026年12月11日",
   "changed": 1
 }
