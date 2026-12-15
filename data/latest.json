@@ -1,10 +1,10 @@
 {
   "source": "https://youzhiyouxing.cn/data",
-  "captured_at": "2026-12-14 21:56:13",
-  "data_time": "2026-12-14 20:00",
+  "captured_at": "2026-12-15 21:41:00",
+  "data_time": "2026-12-15 20:00",
   "market_temp": 34,
   "market_zone": "中估",
-  "market_trend": "温度上升",
+  "market_trend": "温度不变",
   "zones": {
     "低估": {
       "prob": "40%",
@@ -30,14 +30,14 @@
     {
       "code": "000991.SH",
       "name": "全指医药",
-      "temp": 5,
+      "temp": 4,
       "earnings_yield": "1.86%",
       "dividend_yield": "1.23%"
     },
     {
       "code": "000932.SH",
       "name": "800消费",
-      "temp": 6,
+      "temp": 5,
       "earnings_yield": "1.06%",
       "dividend_yield": "2.25%"
     },
@@ -51,16 +51,23 @@
     {
       "code": "000300.SH",
       "name": "沪深300",
-      "temp": 12,
+      "temp": 11,
       "earnings_yield": "5.19%",
       "dividend_yield": "2.36%"
     },
     {
       "code": "932000.CSI",
       "name": "中证2000",
-      "temp": 13,
+      "temp": 12,
       "earnings_yield": "--",
       "dividend_yield": "--"
+    },
+    {
+      "code": "399812.SZ",
+      "name": "中证养老",
+      "temp": 13,
+      "earnings_yield": "5.26%",
+      "dividend_yield": "1.74%"
     },
     {
       "code": "399006.SZ",
@@ -70,18 +77,18 @@
       "dividend_yield": "0.81%"
     },
     {
-      "code": "399812.SZ",
-      "name": "中证养老",
-      "temp": 15,
-      "earnings_yield": "5.26%",
-      "dividend_yield": "1.74%"
-    },
-    {
       "code": "000922.CSI",
       "name": "中证红利",
       "temp": 25,
       "earnings_yield": "4.47%",
       "dividend_yield": "4.86%"
+    },
+    {
+      "code": "000016.SH",
+      "name": "上证50",
+      "temp": 46,
+      "earnings_yield": "5.02%",
+      "dividend_yield": "2.94%"
     },
     {
       "code": "000905.SH",
@@ -91,22 +98,15 @@
       "dividend_yield": "1.52%"
     },
     {
-      "code": "000016.SH",
-      "name": "上证50",
-      "temp": 49,
-      "earnings_yield": "5.02%",
-      "dividend_yield": "2.94%"
-    },
-    {
       "code": "000993.SH",
       "name": "全指信息",
-      "temp": 60,
+      "temp": 61,
       "earnings_yield": "7.37%",
       "dividend_yield": "0.66%"
     }
   ],
   "bond_temp": 99,
-  "bond_yield": "1.51%",
-  "bond_date": "2026年12月14日",
+  "bond_yield": "1.50%",
+  "bond_date": "2026年12月15日",
   "changed": 1
 }
