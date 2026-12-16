@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-15 21:41:04",
-    "as_of": "2026-12-15 20:00",
+    "generated_at": "2026-12-16 20:54:07",
+    "as_of": "2026-12-16 20:00",
     "extra_as_of": "2026-12-15",
     "sources": [
       "有知有行 · 知行温度计 https://youzhiyouxing.cn/data",
@@ -10,10 +10,10 @@
     "note": "额外三只指数（上证指数/科创50/中证A500）为自建温度：5年PE分位与PB分位均值，非有知有行口径。"
   },
   "market": {
-    "t": 34,
+    "t": 33,
     "zone": "中估",
-    "trend": "温度不变",
-    "time": "2026-12-15 20:00",
+    "trend": "温度下降",
+    "time": "2026-12-16 20:00",
     "probs": {
       "低估": {
         "prob": "40%",
@@ -32,7 +32,7 @@
   "bond": {
     "t": 99,
     "yield": "1.50%",
-    "date": "2026年12月15日"
+    "date": "2026年12月16日"
   },
   "indices": {
     "H11136.CSI": {
@@ -67,17 +67,9 @@
       "source": "youzhiyouxing",
       "url": "https://youzhiyouxing.cn/data/indices/000852.SH"
     },
-    "000300.SH": {
-      "name": "沪深300",
-      "t": 11,
-      "iir": "5.19%",
-      "dy": "2.36%",
-      "source": "youzhiyouxing",
-      "url": "https://youzhiyouxing.cn/data/indices/000300.SH"
-    },
     "932000.CSI": {
       "name": "中证2000",
-      "t": 12,
+      "t": 11,
       "iir": "--",
       "dy": "--",
       "source": "youzhiyouxing",
@@ -85,15 +77,23 @@
     },
     "399812.SZ": {
       "name": "中证养老",
-      "t": 13,
+      "t": 11,
       "iir": "5.26%",
       "dy": "1.74%",
       "source": "youzhiyouxing",
       "url": "https://youzhiyouxing.cn/data/indices/399812.SZ"
     },
+    "000300.SH": {
+      "name": "沪深300",
+      "t": 12,
+      "iir": "5.19%",
+      "dy": "2.36%",
+      "source": "youzhiyouxing",
+      "url": "https://youzhiyouxing.cn/data/indices/000300.SH"
+    },
     "399006.SZ": {
       "name": "创业板指",
-      "t": 14,
+      "t": 16,
       "iir": "10.87%",
       "dy": "0.81%",
       "source": "youzhiyouxing",
@@ -117,7 +117,7 @@
     },
     "000905.SH": {
       "name": "中证500",
-      "t": 47,
+      "t": 48,
       "iir": "4.92%",
       "dy": "1.52%",
       "source": "youzhiyouxing",
@@ -125,7 +125,7 @@
     },
     "000993.SH": {
       "name": "全指信息",
-      "t": 61,
+      "t": 62,
       "iir": "7.37%",
       "dy": "0.66%",
       "source": "youzhiyouxing",
