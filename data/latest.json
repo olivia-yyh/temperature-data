@@ -1,7 +1,7 @@
 {
   "source": "https://youzhiyouxing.cn/data",
-  "captured_at": "2026-12-17 20:52:15",
-  "data_time": "2026-12-17 20:00",
+  "captured_at": "2026-12-18 20:53:36",
+  "data_time": "2026-12-18 20:00",
   "market_temp": 33,
   "market_zone": "中估",
   "market_trend": "温度不变",
@@ -30,7 +30,7 @@
     {
       "code": "000991.SH",
       "name": "全指医药",
-      "temp": 3,
+      "temp": 4,
       "earnings_yield": "1.86%",
       "dividend_yield": "1.23%"
     },
@@ -44,9 +44,16 @@
     {
       "code": "000852.SH",
       "name": "中证1000",
-      "temp": 10,
+      "temp": 9,
       "earnings_yield": "3.00%",
       "dividend_yield": "1.07%"
+    },
+    {
+      "code": "932000.CSI",
+      "name": "中证2000",
+      "temp": 11,
+      "earnings_yield": "--",
+      "dividend_yield": "--"
     },
     {
       "code": "399812.SZ",
@@ -63,50 +70,43 @@
       "dividend_yield": "2.36%"
     },
     {
-      "code": "932000.CSI",
-      "name": "中证2000",
-      "temp": 12,
-      "earnings_yield": "--",
-      "dividend_yield": "--"
-    },
-    {
       "code": "399006.SZ",
       "name": "创业板指",
-      "temp": 16,
+      "temp": 15,
       "earnings_yield": "10.87%",
       "dividend_yield": "0.81%"
     },
     {
       "code": "000922.CSI",
       "name": "中证红利",
-      "temp": 24,
+      "temp": 25,
       "earnings_yield": "4.47%",
       "dividend_yield": "4.86%"
     },
     {
-      "code": "000016.SH",
-      "name": "上证50",
-      "temp": 46,
-      "earnings_yield": "5.02%",
-      "dividend_yield": "2.94%"
-    },
-    {
       "code": "000905.SH",
       "name": "中证500",
-      "temp": 47,
+      "temp": 46,
       "earnings_yield": "4.92%",
       "dividend_yield": "1.52%"
     },
     {
+      "code": "000016.SH",
+      "name": "上证50",
+      "temp": 48,
+      "earnings_yield": "5.02%",
+      "dividend_yield": "2.94%"
+    },
+    {
       "code": "000993.SH",
       "name": "全指信息",
-      "temp": 63,
+      "temp": 62,
       "earnings_yield": "7.37%",
       "dividend_yield": "0.66%"
     }
   ],
   "bond_temp": 99,
-  "bond_yield": "1.49%",
-  "bond_date": "2026年12月17日",
+  "bond_yield": "1.51%",
+  "bond_date": "2026年12月18日",
   "changed": 1
 }
